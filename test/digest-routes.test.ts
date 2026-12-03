@@ -34,7 +34,7 @@ describe('digest routes', () => {
 
     const html = await page.text();
     const htmlJobs = [...html.matchAll(/<th scope="row">([^<]+)<\/th>/g)].map((match) => match[1]);
-    const digest = await api.json<Digest>();
+    const digest: Digest = await api.json();
     expect(digest.rows.map((row) => row.job)).toEqual(['alpha', 'zulu']);
     expect(htmlJobs).toEqual(digest.rows.map((row) => row.job));
   });
@@ -64,7 +64,7 @@ describe('digest routes', () => {
     expect(html).toContain('Unreadable log lines: 1');
     expect(html).toContain('<th scope="row">alpha</th>');
     expect(api.status).toBe(200);
-    const digest = await api.json<Digest>();
+    const digest: Digest = await api.json();
     expect(digest.badLines).toBe(1);
     expect(digest.rows.map((row) => row.job)).toEqual(['alpha']);
   });
