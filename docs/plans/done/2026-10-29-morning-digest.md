@@ -1,8 +1,9 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
+closed: 2026-12-04
 ---
 
 # Morning digest
@@ -77,3 +78,15 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+| # | Issue | Blocked by | Worker | Closed |
+|---|-------|-----------|--------|--------|
+| 1 | [Run log reader](https://github.com/wojciech-hermanowicz-allegro/rig-handover/issues/1) | — | Codex · GPT-6 · effort level unavailable | 2026-12-03 |
+| 2 | [Digest page](https://github.com/wojciech-hermanowicz-allegro/rig-handover/issues/2) | #1 (reader type and signature) | Codex · GPT-6 · effort level unavailable | 2026-12-03 |
+| 3 | [Digest JSON](https://github.com/wojciech-hermanowicz-allegro/rig-handover/issues/3) | #1 (reader type and signature) | Codex · GPT-6 · effort level unavailable | 2026-12-03 |
+| 4 | [Board links](https://github.com/wojciech-hermanowicz-allegro/rig-handover/issues/4) | #1 to start, #2 to verify | Codex · GPT-6 · effort level unavailable | 2026-12-03 |
+| 5 | [Route tests](https://github.com/wojciech-hermanowicz-allegro/rig-handover/issues/5) | #1 to start, #2 and #3 to verify | Codex · GPT-6 · effort level unavailable | 2026-12-03 |
+| 6 | [Review preview](https://github.com/wojciech-hermanowicz-allegro/rig-handover/issues/6) | #1–#5 | Codex · GPT-6 · effort level unavailable | 2026-12-04 |
+| 7 | [Preview cleanup](https://github.com/wojciech-hermanowicz-allegro/rig-handover/issues/7) | #6 | Codex · GPT-6 · effort level unavailable | 2026-12-04 |
